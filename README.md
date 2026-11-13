@@ -1,4 +1,4 @@
-# COURSENAME
+# Build AI Agents You Can Trust: Practical Guardrails for Safer, Smarter Automation
 This is the repository for the LinkedIn Learning course `Build AI Agents You Can Trust: Practical Guardrails for Safer, Smarter Automation`. The full course is available from [LinkedIn Learning][lil-course-url].
 
 ![lil-thumbnail-url]
