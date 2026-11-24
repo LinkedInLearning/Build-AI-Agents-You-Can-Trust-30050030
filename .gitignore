@@ -2,3 +2,10 @@
 node_modules
 .tmp
 npm-debug.log
+
+# Course: the learner's working copy (catch_up.py)
+my-agent*/
+__pycache__/
+
+# Production material stays out of this repository: learner-facing files only
+_recording/

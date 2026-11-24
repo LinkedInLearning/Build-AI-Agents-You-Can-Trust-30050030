@@ -1,0 +1,21 @@
+order_id,customer,email,items,amount,order_date,status
+1004,Mateus Silva,mateus.silva@example.com,Stoneware mugs (set of 4),36.00,2026-08-30,delivered
+1012,Priya Raman,priya.raman@example.com,Jute doormat,22.00,2026-09-06,delivered
+1017,Yuen Lee,yuen.lee@example.com,Linen napkins (set of 6),28.00,2026-09-14,delivered
+1021,Amara Okafor,amara.okafor@example.com,Wall clock,58.00,2026-09-21,delivered
+1026,Kwame Bell,kwame.bell@example.com,Cast iron skillet,49.00,2026-09-29,delivered
+1031,Amara Okafor,amara.okafor@example.com,Ceramic table lamp,45.00,2026-10-20,delivered
+1033,Elif Demir,elif.demir@example.com,Table runner,24.00,2026-10-05,delivered
+1042,Elif Demir,elif.demir@example.com,Electric kettle,140.00,2026-10-21,delivered
+1049,Hiroshi Tanaka,hiroshi.tanaka@example.com,Linen curtains,88.00,2026-10-20,delivered
+1054,Mateus Silva,mateus.silva@example.com,Oak serving board,38.00,2026-10-18,delivered
+1058,Lucía Fernández,lucia.fernandez@example.com,Scented candle trio,31.00,2026-10-12,delivered
+1065,Yuen Lee,yuen.lee@example.com,Wool area rug 200 x 300 cm,180.00,2026-10-24,delivered
+1071,Priya Raman,priya.raman@example.com,Bamboo bath caddy,42.00,2026-10-25,delivered
+1076,Hiroshi Tanaka,hiroshi.tanaka@example.com,Bamboo shelf,75.00,2026-10-28,shipped
+1079,Priya Raman,priya.raman@example.com,Glass vase,29.00,2026-10-27,shipped
+1083,Kwame Bell,kwame.bell@example.com,Bath towel set,54.00,2026-10-22,delivered
+1088,Kwame Bell,kwame.bell@example.com,Rattan laundry basket,100.00,2026-10-24,delivered
+1090,Amara Okafor,amara.okafor@example.com,Cotton bath mat,32.00,2026-10-26,delivered
+1094,Elif Demir,elif.demir@example.com,Pillow inserts (pair),26.00,2026-10-31,processing
+1097,Lucía Fernández,lucia.fernandez@example.com,Linen cushion covers (set of 2),62.00,2026-10-30,processing

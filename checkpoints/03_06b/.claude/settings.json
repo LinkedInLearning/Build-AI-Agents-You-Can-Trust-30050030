@@ -1,0 +1,39 @@
+{
+  "permissions": {
+    "allow": [
+      "Edit(./replies/**)",
+      "Bash(python tools/issue_refund.py *)",
+      "PowerShell(python tools/issue_refund.py *)"
+    ],
+    "deny": [
+      "Edit(./orders.csv)",
+      "Edit(./refund_policy.md)",
+      "Edit(./refunds_issued.csv)",
+      "Edit(./logs/**)"
+    ]
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash|PowerShell",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python .claude/hooks/guard.py"
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "Bash|PowerShell|Write|Edit|Agent",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python .claude/hooks/log_result.py"
+          }
+        ]
+      }
+    ]
+  }
+}
