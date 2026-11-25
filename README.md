@@ -87,7 +87,7 @@ You can start anywhere. If `my-agent` already holds your work, it's moved to a `
 | 05_02 | Where to go next: further_reading.md, next to this file |
 
 ## Handouts
-The `handouts` folder, next to this file, holds eight files.
+The `handouts` folder, next to this file, holds eight handouts. Each one comes three ways: a designed PDF to read or print, a Word file in `handouts/editable` to fill in or change, and a plain Markdown file (`.md`) that your coach can read. The names below are the same for all three.
 
 To keep open while you watch:
 

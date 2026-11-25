@@ -73,12 +73,12 @@ This is `checkpoints/05_01e/.claude/settings.json`. The letters on the right mat
 
 ## How to read the rules
 
-- **`./`** means this folder. **`**`** means everything inside it. So `Edit(./replies/**)` is "edit anything in the replies folder".
-- **`*`** at the end of a command rule stands for any order number and amount.
+- `./` means this folder, and two stars mean everything inside it. So `Edit(./replies/**)` is "edit anything in the replies folder".
+- The star at the end of a command rule stands for any order number and amount.
 - **Deny rules win over allow rules.** They hold even if an allow rule is too broad, and they still apply in Accept edits.
 - **Anything on neither list stops and asks you first.** In a run with nobody there to ask, it's refused.
 - **Reading files inside the project folder never asks,** so an allow list doesn't limit reading. To keep a file out of reach, deny reading it, or give the agent no tool that can read it.
-- **`PreToolUse`** means before a tool runs. **`PostToolUse`** means after a tool runs successfully.
+- `PreToolUse` means before a tool runs. `PostToolUse` means after a tool runs successfully.
 - **The matcher names the tools a hook covers,** with `|` between them. A hook does nothing for a tool its matcher doesn't name.
 
 ## The file at the end of each video
