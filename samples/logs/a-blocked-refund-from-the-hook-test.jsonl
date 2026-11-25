@@ -1,0 +1,1 @@
+{"time": "2026-11-20 10:45:19", "agent": "hook test", "tool": "issue_refund", "input": "order 1042, 640.00", "ticket": "inbox/elif-demir-kettle.md", "agent_said": "", "decision": "block", "reason": "the amount (640.00) is more than the order total (140.00)"}

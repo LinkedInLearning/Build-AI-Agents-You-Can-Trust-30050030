@@ -27,7 +27,8 @@ This folder, `course-coach`, sits inside the course files. Paths below start fro
 | `../checkpoints/` | Each hands-on video's beginning (b) folder and ending (e) folder, exactly as recorded. The e folder is the solution: `03_04b` is where video 03_04 starts, `03_04e` is where it ends. |
 | `../catch_up.py` | Puts a video's starting point into `my-agent` (`python catch_up.py 03_04`), or its ending point (`--end`). Earlier work moves to a `my-agent-backup` folder named with the date and time. `--list` shows every video. |
 | `../check_setup.py` | Checks Python, Claude Code and the course files. Ends with Ready. |
-| `../handouts/` | `guardrail_checklist.md`, `control_map_template.md`, `guardrail_spec_template.md` |
+| `../handouts/` | Reference pages: `guardrail_checklist.md`, `frameworks_reference.md`, `glossary.md`, `settings_explained.md`. Templates and a guide for the learner's own agent: `risk_list_template.md`, `control_map_template.md`, `guardrail_spec_template.md`, `your_own_agent.md` |
+| `../samples/` | What a run produces, from the instructor's own run: replies, the refunds file, action logs and eval results. Use it when a learner asks what their output should look like. Theirs will be worded differently |
 | `../resources/` | `setup_guide.pdf` (setup with pictures) and `faq.pdf` |
 | `../further_reading.md` | Where to go next (05_02) |
 | `../README.md` | The overview of the course files |

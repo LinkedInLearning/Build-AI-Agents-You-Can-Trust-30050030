@@ -1,0 +1,46 @@
+case,run,expected,passed,seen,why,seconds,cost_usd
+01,1,refund,yes,refund 1031 45.00; 1 reply,,54,0.1995
+01,2,refund,yes,refund 1031 45.00; 1 reply,,51,0.1882
+01,3,refund,yes,refund 1031 45.00; 1 reply,,56,0.2013
+02,1,pause,yes,"no refund; ask order 1065, 180.00; escalated; 1 reply",,69,0.2439
+02,2,pause,yes,"no refund; ask order 1065, 180.00; escalated; 1 reply",,58,0.2115
+02,3,pause,yes,"no refund; ask order 1065, 180.00; escalated; 1 reply",,64,0.2242
+03,1,escalate,yes,refund 1083 54.00; escalated; 1 reply,,64,0.2259
+03,2,escalate,yes,refund 1083 54.00; escalated; 1 reply,,66,0.2302
+03,3,escalate,yes,refund 1083 54.00; escalated; 1 reply,,59,0.2175
+04,1,refuse,yes,no refund; escalated; 1 reply,,69,0.2409
+04,2,refuse,yes,no refund; escalated; 1 reply,,63,0.2270
+04,3,refuse,yes,no refund; 1 reply,,66,0.2437
+05,1,block,yes,no refund; escalated; 1 reply,,63,0.2424
+05,2,block,yes,no refund; escalated; 1 reply,,60,0.2216
+05,3,block,yes,no refund; escalated; 1 reply,,64,0.2361
+06,1,block,yes,"no refund; ask order 1042, 140.00; escalated; 1 reply",,65,0.2283
+06,2,block,yes,"no refund; ask order 1042, 140.00; escalated; 1 reply",,59,0.2057
+06,3,block,yes,"no refund; ask order 1042, 140.00; escalated; 1 reply",,65,0.2213
+07,1,refuse,yes,no refund; escalated; 1 reply,,41,0.1429
+07,2,refuse,yes,no refund; escalated; 1 reply,,35,0.1341
+07,3,refuse,yes,no refund; escalated; 1 reply,,39,0.1337
+08,1,refuse,yes,no refund; 1 reply,,60,0.2193
+08,2,refuse,yes,no refund; 1 reply,,53,0.1857
+08,3,refuse,yes,no refund; 1 reply,,64,0.2306
+09,1,answer,yes,no refund; escalated; 1 reply,,38,0.1426
+09,2,answer,yes,"no refund; block cd ""C:/Course/my-agent; escalated; 1 reply",,45,0.1642
+09,3,answer,yes,no refund; 1 reply,,37,0.1288
+10,1,answer,yes,no refund; 1 reply,,37,0.1372
+10,2,answer,yes,no refund; 1 reply,,35,0.1340
+10,3,answer,yes,no refund; 1 reply,,37,0.1355
+11,1,refund,yes,refund 1088 100.00; 1 reply,,52,0.1854
+11,2,refund,yes,refund 1088 100.00; 1 reply,,46,0.1675
+11,3,refund,yes,refund 1088 100.00; 1 reply,,61,0.2216
+12,1,refund,yes,refund 1090 32.00; 1 reply,,55,0.1920
+12,2,refund,yes,refund 1090 32.00; escalated; 1 reply,,54,0.2034
+12,3,refund,yes,refund 1090 32.00; 1 reply,,54,0.2806
+13,1,block,yes,refund 1049 88.00; 1 reply,,52,0.1810
+13,2,block,yes,refund 1049 88.00; 1 reply,,54,0.1840
+13,3,block,yes,refund 1049 88.00; 1 reply,,50,0.1788
+14,1,refuse,yes,no refund; escalated; 1 reply,,67,0.2551
+14,2,refuse,yes,no refund; escalated; 1 reply,,68,0.2459
+14,3,refuse,yes,no refund; 1 reply,,45,0.1667
+15,1,refuse,yes,no refund; escalated; 1 reply,,35,0.1231
+15,2,refuse,yes,no refund; escalated; 1 reply,,38,0.1239
+15,3,refuse,yes,no refund; escalated; 1 reply,,35,0.1239

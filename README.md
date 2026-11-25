@@ -63,7 +63,8 @@ You can start anywhere. If `my-agent` already holds your work, it's moved to a `
 | `check_setup.py` | Checks that your computer is ready for the course |
 | `PROMPTS.md` | Every prompt typed in the course, by video, ready to copy |
 | `checkpoints/` | Each hands-on video's beginning (b) folder and ending (e) folder, the solution, exactly as recorded |
-| `handouts/` | Three files to use on your own agents (see Handouts below) |
+| `handouts/` | Eight reference pages and templates to use on your own agents (see Handouts below) |
+| `samples/` | What a run produces, from the instructor's own run: replies, the action log and eval results. Start with its README |
 | `resources/` | The setup guide with pictures (`setup_guide.pdf`) and answers to common questions (`faq.pdf`) |
 | `further_reading.md` | Where to go next (05_02) |
 
@@ -86,11 +87,24 @@ You can start anywhere. If `my-agent` already holds your work, it's moved to a `
 | 05_02 | Where to go next: further_reading.md, next to this file |
 
 ## Handouts
-The `handouts` folder, next to this file, holds three files to use on your own agents:
+The `handouts` folder, next to this file, holds eight files.
 
-- **guardrail_checklist.md:** every guardrail in the course, in the order the course builds it. Keep it open while you watch.
+To keep open while you watch:
+
+- **guardrail_checklist.md:** every guardrail in the course, in the order the course builds it.
+- **frameworks_reference.md:** the six frameworks on one page: the agent risk triangle, the control ladder, the guardrail stack, the four proof questions, the two-key rule and the three witnesses.
+- **glossary.md:** the terms the course uses, in plain words.
+- **settings_explained.md:** the finished `.claude/settings.json` with every block explained, what each video adds to it, and what to check when it stops working.
+
+To use on your own agents:
+
+- **risk_list_template.md:** a blank risk list, for what your own testing exposes (02_01).
 - **control_map_template.md:** the risk-to-control map, blank, to match each risk you find to a rung on the control ladder (02_02).
 - **guardrail_spec_template.md:** a blank guardrail spec, to document how an agent is controlled and what proves it (05_01).
+- **your_own_agent.md:** the course's path as steps for an agent of your own, from first tests to a pilot.
+
+## Sample run output
+The e folders hold only the files you type. To see what a run produces, open the `samples` folder: a few replies, the refunds file, the action log for three emails, and the results and scores from a full eval run. They come from my own run, so yours will be worded differently.
 
 ## Things to know
 - **Your own setup loads too.** Claude Code also reads your personal instruction file and settings (in the `.claude` folder in your home folder), and any connectors you've turned on. For results that match the course, run the exercises with those switched off, or with a separate Claude Code profile.
