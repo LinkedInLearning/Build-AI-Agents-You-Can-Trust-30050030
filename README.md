@@ -5,9 +5,18 @@ This is the repository for the LinkedIn Learning course `Build AI Agents You Can
 
 ## Course Description
 
+AI agents can take real actions, which means the controls around them matter as much as the prompts. In this hands-on course, build an AI agent in Claude, then add guardrails in layers: clear instructions, limited tool and connector access, human approval checkpoints, and hooks that enforce rules automatically. Next, split the work across a small team of agents, with the guardrails covering each one. Along the way, find where the agent can go wrong, log every action, and test the controls with evals that include normal, out-of-scope, and deliberately problematic requests. Download the starter files, prompts, and test cases to try it yourself. By the end, you'll have a guardrailed agent team and a repeatable method for adding enforced controls to your own agent workflows.
+
 In this course, instructor Jacqueline DeStefano-Tangorra shows how to build an AI agent you can trust and control. You build a support agent that works the customer inbox for Lamp & Kettle, a fictional online store for home goods, then find its risks, add guardrails, and prove they work with evals.
 
 **Nothing here is real.** The store, the customers and the orders are made up, every email address uses example.com, and every refund is simulated: the refund tool writes one line to `refunds_issued.csv`, and no money moves.
+
+## Learning Objectives
+- Identify risks and failure points in an AI agent's behavior, access, and actions.
+- Apply layered guardrails: instructions, tool and connector permissions, human approval checkpoints, and hooks.
+- Log agent actions so a person can review what happened and why.
+- Build and run evals that test guardrails with expected, out-of-scope, and adversarial scenarios.
+- Split work across agents and document each agent's role, boundaries, and controls for a team handoff.
 
 ## Instructions
 This repository holds every exercise file for the course in one place, on the `main` branch. There are no per-video branches: each hands-on video has a beginning folder and an ending folder inside `checkpoints`, and a short script loads either one for you. The naming convention is `CHAPTER#_MOVIE#`, followed by `b` for "beginning" or `e` for "end". As an example, `checkpoints/03_04b` is the agent as it is at the beginning of chapter 3, video 4, and `checkpoints/03_04e` is the agent as it is at the end of that video.
@@ -119,12 +128,16 @@ Jacqueline DeStefano-Tangorra
 
 Enterprise AI Advisor, CPA, CFE, CDMP. Founder and CEO of Omni BI Solutions (OBIS).
 
-Check out my other courses on [LinkedIn Learning](https://www.linkedin.com/learning/instructors/).
+Jacqueline co-founded DataOps, an enterprise AI and data consulting firm. She contributes to Entrepreneur magazine and sits on the Forbes Technology Council as an AI and data governance advisor. Previously, Jacqueline worked for PricewaterhouseCoopers as a financial auditor and technology consultant.
+
+Jacqueline is also a published author of three books. Her latest work, AI Can Feel, explores the intersection of AI and human creativity in poetry. Outside of her work in technology, Jacqueline is a poet, pianist, and songwriter.
+
+Check out my other courses on [LinkedIn Learning](https://www.linkedin.com/learning/instructors/jacqueline-destefano-tangorra-cpa-cfe-cdmp?u=104).
 
 ---
 © 2026 Omni BI Solutions (OBIS). All rights reserved. Powered by OBIS.
 
 [0]: # (Replace these placeholder URLs with actual course URLs)
 
-[lil-course-url]: https://www.linkedin.com/learning/
-[lil-thumbnail-url]: https://media.licdn.com/dms/image/v2/D4E0DAQG0eDHsyOSqTA/learning-public-crop_675_1200/B4EZVdqqdwHUAY-/0/1741033220778?e=2147483647&v=beta&t=FxUDo6FA8W8CiFROwqfZKL_mzQhYx9loYLfjN-LNjgA
+[lil-course-url]: https://www.linkedin.com/learning/build-ai-agents-you-can-trust-practical-guardrails-for-safer-smarter-automation/build-an-ai-agent-you-can-trust-and-control?u=104
+[lil-thumbnail-url]: https://media.licdn.com/dms/image/v2/D560DAQFSECnTJxoimA/learning-public-crop_675_1200/B56aIuo_bgIEAc-/0/1796078827504?e=2147483647&v=beta&t=kkSX7NlMy1jGmkOqB6siYfm45HD1M_NFcXAgwTNkv6c
